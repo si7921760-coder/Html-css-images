@@ -1,0 +1,144 @@
+/* --- SK TOWER CUSTOM LUXURY THEME --- */
+
+:root {
+    --primary-gold: #D4AF37;   /* Classic Luxury Gold */
+    --deep-navy: #0A192F;     /* Professional Midnight Blue */
+    --soft-white: #F8F9FA;
+    --accent-gray: #E5E7EB;
+    --transition: all 0.3s ease-in-out;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--soft-white);
+    color: var(--deep-navy);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* --- NAVIGATION --- */
+.navbar {
+    background-color: rgb(99, 35, 160);
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--deep-navy);
+    letter-spacing: 2px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--deep-navy);
+    margin-left: 2rem;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.nav-links a:hover {
+    color: var(--primary-gold);
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    height: 85vh;
+    background: linear-gradient(rgba(214, 52, 40, 0.7), rgba(177, 151, 81, 0.7)), 
+                url('https://images.unsplash.com/photo-1582407947304-fd86f028f716?auto=format&fit=crop&w=1600&q=80'); /* Replace with actual SK Tower Image */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: var(--accent-gray);
+}
+
+/* --- BUTTONS --- */
+.btn-primary {
+    background-color: var(--primary-gold);
+    color: rgb(31, 184, 69);
+    padding: 12px 35px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: var(--transition);
+    border: 2px solid var(--primary-gold);
+}
+
+.btn-primary:hover {
+    background-color: transparent;
+    color: var(--primary-gold);
+}
+
+/* --- ROOM CARDS / PRICING --- */
+.room-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 50px 5%;
+}
+
+.room-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.room-card:hover {
+    transform: translateY(-10px);
+}
+
+.room-info {
+    padding: 1.5rem;
+}
+
+.room-price {
+    font-size: 1.5rem;
+    color: var(--primary-gold);
+    font-weight: bold;
+}
+
+/* --- AMENITIES ICONS --- */
+.amenity-icon {
+    font-size: 2.5rem;
+    color: var(--primary-gold);
+    margin-bottom: 1rem;
+}
+
+/* --- FOOTER --- */
+footer {
+    background: var(--deep-navy);
+    color: white;
+    padding: 3rem 5% 1rem;
+    text-align: center;
+}
+
+/* --- MOBILE RESPONSIVENESS --- */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none; /* Add a burger menu for real production */
+    }
+}

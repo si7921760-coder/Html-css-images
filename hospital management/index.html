@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Hospital Management System</h1>
+
+{% if session.get('user') %}
+<p>Logged in as: {{ session['user'] }} | <a href="/logout">Logout</a></p>
+
+<nav>
+    <a href="/dashboard">Dashboard</a> |
+    <a href="/patients">Patients</a> |
+    <a href="/doctors">Doctors</a> |
+    <a href="/appointments">Appointments</a>
+</nav>
+<hr>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: hsl(81, 92%, 30%);
+}  
+header{
+    background:#4a4a74;
+    color:yellow;
+    padding:20px;
+    text-align: center;
+}
+
+header h1{
+    margin:0;
+    font-size: large;
+    
+}
+
+ nav a{ 
+       color:white
+       text-decoration:none;
+       margin:0  15x
+
+    </div>
